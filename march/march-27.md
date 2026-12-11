@@ -1,10 +1,8 @@
 ---
-title: March 27 - Drawing Near To God | Faith's Checkbook Online
-linkTitle: '27'
+title: "March 27 — Drawing Near To God"
+linkTitle: "27"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. The nearer we come to God, the more graciously will He reveal Himself to us."
 weight: 27
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. The nearer
-  we come to God, the more graciously will He reveal Himself to us.
 ---
 
 

@@ -1,10 +1,8 @@
 ---
-title: March 26 - The Care Of The Poor | Faith's Checkbook Online
-linkTitle: '26'
+title: "March 26 — The Care Of The Poor"
+linkTitle: "26"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Remember that this is a promise to the man who considers the poor."
 weight: 26
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Remember that
-  this is a promise to the man who considers the poor.
 ---
 
 

@@ -1,10 +1,8 @@
 ---
-title: March 22 - Grace For The Humble | Faith's Checkbook Online
-linkTitle: '22'
+title: "March 22 — Grace For The Humble"
+linkTitle: "22"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Humble hearts seek grace, and therefore they get it."
 weight: 22
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Humble hearts
-  seek grace, and therefore they get it.
 ---
 
 

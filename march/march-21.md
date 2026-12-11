@@ -1,10 +1,8 @@
 ---
-title: March 21 - Avoid That Slip | Faith's Checkbook Online
-linkTitle: '21'
+title: "March 21 — Avoid That Slip"
+linkTitle: "21"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. That is to say, if we follow the ways of wisdom and holiness we shall be preserved in them."
 weight: 21
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. That is to
-  say, if we follow the ways of wisdom and holiness we shall be preserved in them.
 ---
 
 

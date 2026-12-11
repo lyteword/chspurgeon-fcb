@@ -1,10 +1,8 @@
 ---
-title: March 17 - Fear To Fear | Faith's Checkbook Online
-linkTitle: '17'
+title: "March 17 — Fear To Fear"
+linkTitle: "17"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Whenever fear comes in and makes us falter, we are in danger of falling into sin."
 weight: 17
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Whenever fear
-  comes in and makes us falter, we are in danger of falling into sin.
 ---
 
 

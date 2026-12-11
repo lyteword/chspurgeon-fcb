@@ -1,11 +1,8 @@
 ---
-title: March 4 - Honor God | Faith's Checkbook Online
-linkTitle: '4'
+title: "March 4 — Honor God"
+linkTitle: "4"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Do I make the honor of God the great object of my life and the rule of my conduct? If so, He will honor me."
 weight: 4
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Do I make
-  the honor of God the great object of my life and the rule of my conduct? If so,
-  He will honor me.
 ---
 
 

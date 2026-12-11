@@ -1,10 +1,8 @@
 ---
-title: March 7 - From Fetters Free | Faith's Checkbook Online
-linkTitle: '7'
+title: "March 7 — From Fetters Free"
+linkTitle: "7"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. He has done it."
 weight: 7
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. He has done
-  it.
 ---
 
 
