@@ -1,11 +1,8 @@
 ---
-title: July 24 - Perfect Purity | Faith's Checkbook Online
-linkTitle: '24'
+title: "July 24 — Perfect Purity"
+linkTitle: "24"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Warrior of the cross, fight on! Never rest till thy victory is complete, for thine eternal reward will prove worthy of a life of warfare."
 weight: 24
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Warrior of
-  the cross, fight on! Never rest till thy victory is complete, for thine eternal
-  reward will prove worthy of a life of warfare.
 ---
 
 

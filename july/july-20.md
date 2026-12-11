@@ -1,10 +1,8 @@
 ---
-title: July 20 - Looking For Him | Faith's Checkbook Online
-linkTitle: '20'
+title: "July 20 — Looking For Him"
+linkTitle: "20"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. This is our hope."
 weight: 20
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. This is our
-  hope.
 ---
 
 

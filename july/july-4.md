@@ -1,11 +1,8 @@
 ---
-title: July 4 - The Word, Necessary Food | Faith's Checkbook Online
-linkTitle: '4'
+title: "July 4 — The Word, Necessary Food"
+linkTitle: "4"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. If God so willed it we could live without bread, even as Jesus did for forty days; but we could not live without His Word."
 weight: 4
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. If God so
-  willed it we could live without bread, even as Jesus did for forty days; but we
-  could not live without His Word.
 ---
 
 

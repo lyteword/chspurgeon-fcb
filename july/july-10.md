@@ -1,10 +1,8 @@
 ---
-title: July 10 - Love The Church | Faith's Checkbook Online
-linkTitle: '10'
+title: "July 10 — Love The Church"
+linkTitle: "10"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Yes, our prayers for the church will be heard."
 weight: 10
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Yes, our prayers
-  for the church will be heard.
 ---
 
 

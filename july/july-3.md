@@ -1,10 +1,8 @@
 ---
-title: July 3 - A Guide All The Way | Faith's Checkbook Online
-linkTitle: '3'
+title: "July 3 — A Guide All The Way"
+linkTitle: "3"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. We need a guide."
 weight: 3
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. We need a
-  guide.
 ---
 
 

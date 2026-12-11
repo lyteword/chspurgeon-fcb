@@ -1,10 +1,8 @@
 ---
-title: July 14 - Burdens Cast On Him | Faith's Checkbook Online
-linkTitle: '14'
+title: "July 14 — Burdens Cast On Him"
+linkTitle: "14"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. It is a heavy burden, roll it on Omnipotence."
 weight: 14
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. It is a heavy
-  burden, roll it on Omnipotence.
 ---
 
 

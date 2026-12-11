@@ -1,10 +1,8 @@
 ---
-title: July 2 - Refreshing Sleep | Faith's Checkbook Online
-linkTitle: '2'
+title: "July 2 — Refreshing Sleep"
+linkTitle: "2"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Ours is not a life of anxious care, but of happy faith."
 weight: 2
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Ours is not
-  a life of anxious care, but of happy faith.
 ---
 
 

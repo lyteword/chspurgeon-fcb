@@ -1,10 +1,8 @@
 ---
-title: July 13 - Implicit Trust | Faith's Checkbook Online
-linkTitle: '13'
+title: "July 13 — Implicit Trust"
+linkTitle: "13"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Behold the protecting power of trust in God."
 weight: 13
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Behold the
-  protecting power of trust in God.
 ---
 
 

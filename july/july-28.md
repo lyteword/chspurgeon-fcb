@@ -1,10 +1,8 @@
 ---
-title: July 28 - Bow Down; Be Lifted Up | Faith's Checkbook Online
-linkTitle: '28'
+title: "July 28 — Bow Down; Be Lifted Up"
+linkTitle: "28"
+description: "'Daily readings from Faith''s Checkbook by Charles Spurgeon. This is tantamount to a promise: if we will bow down, the Lord will lift us up.'"
 weight: 28
-description: >
-  'Daily readings from Faith''s Checkbook by Charles Spurgeon. This is
-  tantamount to a promise: if we will bow down, the Lord will lift us up.'
 ---
 
 
