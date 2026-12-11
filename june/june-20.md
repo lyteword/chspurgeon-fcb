@@ -1,10 +1,8 @@
 ---
-title: June 20 - The Lord Our Companion | Faith's Checkbook Online
-linkTitle: '20'
+title: "June 20 — The Lord Our Companion"
+linkTitle: "20"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Sweet are these words in describing a deathbed assurance."
 weight: 20
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Sweet are
-  these words in describing a deathbed assurance.
 ---
 
 

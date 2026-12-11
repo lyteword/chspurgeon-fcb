@@ -1,11 +1,8 @@
 ---
-title: June 28 - One Look From The Lord | Faith's Checkbook Online
-linkTitle: '28'
+title: "June 28 — One Look From The Lord"
+linkTitle: "28"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. What a look was that which the Lord gave to Gideon! He looked him out of his discouragements into a holy bravery."
 weight: 28
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. What a look
-  was that which the Lord gave to Gideon! He looked him out of his discouragements
-  into a holy bravery.
 ---
 
 

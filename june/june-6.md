@@ -1,10 +1,8 @@
 ---
-title: June 6 - He Always Listens | Faith's Checkbook Online
-linkTitle: '6'
+title: "June 6 — He Always Listens"
+linkTitle: "6"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. The experience here recorded is mine."
 weight: 6
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. The experience
-  here recorded is mine.
 ---
 
 

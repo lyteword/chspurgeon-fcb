@@ -1,10 +1,8 @@
 ---
-title: June 30 - Back Then Forward | Faith's Checkbook Online
-linkTitle: '30'
+title: "June 30 — Back Then Forward"
+linkTitle: "30"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Notwithstanding our sins, the Lord is still faithful in His love to us."
 weight: 30
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Notwithstanding
-  our sins, the Lord is still faithful in His love to us.
 ---
 
 
