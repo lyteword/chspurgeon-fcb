@@ -1,10 +1,8 @@
 ---
-title: December 28 - Absolute Assurance | Faith's Checkbook Online
-linkTitle: '28'
+title: "December 28 — Absolute Assurance"
+linkTitle: "28"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Several times in the Scriptures the Lord hath said this."
 weight: 28
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Several times
-  in the Scriptures the Lord hath said this.
 ---
 
 

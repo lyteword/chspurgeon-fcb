@@ -1,10 +1,8 @@
 ---
-title: December 8 - Following Leads To Honor | Faith's Checkbook Online
-linkTitle: '8'
+title: "December 8 — Following Leads To Honor"
+linkTitle: "8"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. The highest service is imitation."
 weight: 8
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. The highest
-  service is imitation.
 ---
 
 
