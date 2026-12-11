@@ -1,10 +1,8 @@
 ---
-title: November 1 - Perfection And Preservation | Faith's Checkbook Online
-linkTitle: '1'
+title: "November 1 — Perfection And Preservation"
+linkTitle: "1"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. What will He do? He will sanctify us wholly."
 weight: 1
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. What will
-  He do? He will sanctify us wholly.
 ---
 
 

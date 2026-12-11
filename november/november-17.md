@@ -1,10 +1,8 @@
 ---
-title: November 17 - God Never Forsakes | Faith's Checkbook Online
-linkTitle: '17'
+title: "November 17 — God Never Forsakes"
+linkTitle: "17"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. No, nor will He cast even so much as one of them."
 weight: 17
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. No, nor will
-  He cast even so much as one of them.
 ---
 
 
