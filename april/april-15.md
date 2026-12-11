@@ -1,10 +1,8 @@
 ---
-title: April 15 - Desires Of Rlghteous Granted | Faith's Checkbook Online
-linkTitle: '15'
+title: "April 15 — Desires Of Rlghteous Granted"
+linkTitle: "15"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Because it is a righteous desire it is safe for God to grant it."
 weight: 15
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Because it
-  is a righteous desire it is safe for God to grant it.
 ---
 
 

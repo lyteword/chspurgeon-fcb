@@ -1,10 +1,8 @@
 ---
-title: April 5 - Not Forgotten | Faith's Checkbook Online
-linkTitle: '5'
+title: "April 5 — Not Forgotten"
+linkTitle: "5"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Our Jehovah cannot so forget His servants as to cease to love them."
 weight: 5
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Our Jehovah
-  cannot so forget His servants as to cease to love them.
 ---
 
 

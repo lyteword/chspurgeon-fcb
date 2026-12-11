@@ -1,11 +1,8 @@
 ---
-title: April 1 - The King's Highway | Faith's Checkbook Online
-linkTitle: '1'
+title: "April 1 — The King's Highway"
+linkTitle: "1"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. The way of holiness is so straight and plain that the simplest minds cannot go astray if they constantly follow it."
 weight: 1
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. The way of
-  holiness is so straight and plain that the simplest minds cannot go astray if they
-  constantly follow it.
 ---
 
 

@@ -1,10 +1,8 @@
 ---
-title: April 17 - Enemies At Peace | Faith's Checkbook Online
-linkTitle: '17'
+title: "April 17 — Enemies At Peace"
+linkTitle: "17"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. I must see that my ways please the Lord."
 weight: 17
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. I must see
-  that my ways please the Lord.
 ---
 
 

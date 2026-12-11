@@ -1,10 +1,8 @@
 ---
-title: April 21 - God Repays | Faith's Checkbook Online
-linkTitle: '21'
+title: "April 21 — God Repays"
+linkTitle: "21"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. We are to give to the poor out of pity."
 weight: 21
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. We are to
-  give to the poor out of pity.
 ---
 
 

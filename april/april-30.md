@@ -1,10 +1,8 @@
 ---
-title: April 30 - The Overcomer's Reward | Faith's Checkbook Online
-linkTitle: '30'
+title: "April 30 — The Overcomer's Reward"
+linkTitle: "30"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. My heart, be thou stirred up to persevere in the holy war, for the reward of victory is great."
 weight: 30
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. My heart,
-  be thou stirred up to persevere in the holy war, for the reward of victory is great.
 ---
 
 

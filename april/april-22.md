@@ -1,10 +1,8 @@
 ---
-title: April 22 - Power To Raise | Faith's Checkbook Online
-linkTitle: '22'
+title: "April 22 — Power To Raise"
+linkTitle: "22"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Am I bowed down? Then let me urge this word of grace before the Lord."
 weight: 22
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Am I bowed
-  down? Then let me urge this word of grace before the Lord.
 ---
 
 

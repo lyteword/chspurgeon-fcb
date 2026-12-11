@@ -1,10 +1,8 @@
 ---
-title: April 11 - Close Fellowship | Faith's Checkbook Online
-linkTitle: '11'
+title: "April 11 — Close Fellowship"
+linkTitle: "11"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Truly, whatever else we do not know, we know the Lord."
 weight: 11
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Truly, whatever
-  else we do not know, we know the Lord.
 ---
 
 

@@ -1,10 +1,8 @@
 ---
-title: April 3 - Sensitive To Warning | Faith's Checkbook Online
-linkTitle: '3'
+title: "April 3 — Sensitive To Warning"
+linkTitle: "3"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Many despise warning, and perish."
 weight: 3
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Many despise
-  warning, and perish.
 ---
 
 

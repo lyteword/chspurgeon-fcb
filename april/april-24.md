@@ -1,11 +1,8 @@
 ---
-title: April 24 - Condition Of Blessing | Faith's Checkbook Online
-linkTitle: '24'
+title: "April 24 — Condition Of Blessing"
+linkTitle: "24"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Many read and plead this promise without noticing the condition upon which the blessing is promised."
 weight: 24
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Many read
-  and plead this promise without noticing the condition upon which the blessing is
-  promised.
 ---
 
 

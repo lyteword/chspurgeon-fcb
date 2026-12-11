@@ -1,10 +1,8 @@
 ---
-title: April 4 - God's Hornets | Faith's Checkbook Online
-linkTitle: '4'
+title: "April 4 — God's Hornets"
+linkTitle: "4"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. What the hornets were we need not consider."
 weight: 4
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. What the hornets
-  were we need not consider.
 ---
 
 
