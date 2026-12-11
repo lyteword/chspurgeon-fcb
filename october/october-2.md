@@ -1,10 +1,8 @@
 ---
-title: October 2 - Comfort En Route Home | Faith's Checkbook Online
-linkTitle: '2'
+title: "October 2 — Comfort En Route Home"
+linkTitle: "2"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Joseph had been an incarnate providence to his brethren."
 weight: 2
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Joseph had
-  been an incarnate providence to his brethren.
 ---
 
 

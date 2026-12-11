@@ -1,10 +1,8 @@
 ---
-title: March 19 - Becoming Fit For Glory | Faith's Checkbook Online
-linkTitle: '19'
+title: "March 19 — Becoming Fit For Glory"
+linkTitle: "19"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Grace is what we need just now, and it is to be had freely."
 weight: 19
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Grace is what
-  we need just now, and it is to be had freely.
 ---
 
 

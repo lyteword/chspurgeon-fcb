@@ -1,10 +1,8 @@
 ---
-title: October 11 - Free To Travel | Faith's Checkbook Online
-linkTitle: '11'
+title: "October 11 — Free To Travel"
+linkTitle: "11"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. A solace for sick saints."
 weight: 11
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. A solace for
-  sick saints.
 ---
 
 

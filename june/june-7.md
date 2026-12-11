@@ -1,10 +1,8 @@
 ---
-title: June 7 - The Safest Place | Faith's Checkbook Online
-linkTitle: '7'
+title: "June 7 — The Safest Place"
+linkTitle: "7"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. We believe in the eternal security of the saints."
 weight: 7
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. We believe
-  in the eternal security of the saints.
 ---
 
 

@@ -1,10 +1,8 @@
 ---
-title: April 10 - Look And Live | Faith's Checkbook Online
-linkTitle: '10'
+title: "April 10 — Look And Live"
+linkTitle: "10"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. This is a glorious gospel type."
 weight: 10
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. This is a
-  glorious gospel type.
 ---
 
 

@@ -1,10 +1,8 @@
 ---
-title: February 16 - You Deal With God | Faith's Checkbook Online
-linkTitle: '16'
+title: "February 16 — You Deal With God"
+linkTitle: "16"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. The Lord thus makes known His sparing mercies."
 weight: 16
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. The Lord thus
-  makes known His sparing mercies.
 ---
 
 

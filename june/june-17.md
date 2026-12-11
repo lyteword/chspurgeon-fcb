@@ -1,10 +1,8 @@
 ---
-title: June 17 - Our Field Of Battle | Faith's Checkbook Online
-linkTitle: '17'
+title: "June 17 — Our Field Of Battle"
+linkTitle: "17"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. We have no enemies but the enemies of God."
 weight: 17
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. We have no
-  enemies but the enemies of God.
 ---
 
 

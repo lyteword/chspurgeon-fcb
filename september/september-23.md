@@ -1,10 +1,8 @@
 ---
-title: Sept. 23 - Deliverance From Dust And Chaff | Faith's Checkbook Online
-linkTitle: '23'
+title: "Sept. 23 — Deliverance From Dust And Chaff"
+linkTitle: "23"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. The sifting process is going on still."
 weight: 23
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. The sifting
-  process is going on still.
 ---
 
 

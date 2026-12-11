@@ -1,11 +1,8 @@
 ---
-title: August 18 - Seekers, Finders | Faith's Checkbook Online
-linkTitle: '18'
+title: "August 18 — Seekers, Finders"
+linkTitle: "18"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. We need our God; He is to be had for the seeking; and He will not deny Himself to any one of us if we personally seek His face."
 weight: 18
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. We need our
-  God; He is to be had for the seeking; and He will not deny Himself to any one of
-  us if we personally seek His face.
 ---
 
 

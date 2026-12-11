@@ -1,10 +1,8 @@
 ---
-title: February 12 - God Delights To Give | Faith's Checkbook Online
-linkTitle: '12'
+title: "February 12 — God Delights To Give"
+linkTitle: "12"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. A special blessing for a memorable occasion."
 weight: 12
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. A special
-  blessing for a memorable occasion.
 ---
 
 

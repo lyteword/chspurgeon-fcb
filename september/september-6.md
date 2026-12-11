@@ -1,10 +1,8 @@
 ---
-title: Sept. 6 - A Strong Heart | Faith's Checkbook Online
-linkTitle: '6'
+title: "Sept. 6 — A Strong Heart"
+linkTitle: "6"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Wait! Wait! Let your waiting be on the Lord! He is worth waiting for."
 weight: 6
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Wait! Wait!
-  Let your waiting be on the Lord! He is worth waiting for.
 ---
 
 

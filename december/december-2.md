@@ -1,10 +1,8 @@
 ---
-title: December 2 - Our Holiest Example | Faith's Checkbook Online
-linkTitle: '2'
+title: "December 2 — Our Holiest Example"
+linkTitle: "2"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. This is the way to live."
 weight: 2
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. This is the
-  way to live.
 ---
 
 

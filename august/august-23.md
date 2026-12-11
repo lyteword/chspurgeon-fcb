@@ -1,10 +1,8 @@
 ---
-title: August 23 - Love And Seek True Wisdom | Faith's Checkbook Online
-linkTitle: '23'
+title: "August 23 — Love And Seek True Wisdom"
+linkTitle: "23"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Wisdom loves her lovers, and seeks her seekers."
 weight: 23
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Wisdom loves
-  her lovers, and seeks her seekers.
 ---
 
 

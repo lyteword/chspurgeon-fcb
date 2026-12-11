@@ -1,10 +1,8 @@
 ---
-title: May 17 - No Need To Stint | Faith's Checkbook Online
-linkTitle: '17'
+title: "May 17 — No Need To Stint"
+linkTitle: "17"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. The Book of Proverbs is also a Book of Promises."
 weight: 17
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. The Book of
-  Proverbs is also a Book of Promises.
 ---
 
 

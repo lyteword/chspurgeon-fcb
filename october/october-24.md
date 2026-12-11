@@ -1,11 +1,8 @@
 ---
-title: October 24 - Godly Stability | Faith's Checkbook Online
-linkTitle: '24'
+title: "October 24 — Godly Stability"
+linkTitle: "24"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Stability in the fear and faith of God will make a man like a wall of brass, which no one can batter down or break."
 weight: 24
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Stability
-  in the fear and faith of God will make a man like a wall of brass, which no one
-  can batter down or break.
 ---
 
 

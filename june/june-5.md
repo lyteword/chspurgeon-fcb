@@ -1,11 +1,8 @@
 ---
-title: June 5 - Is There A Difference? | Faith's Checkbook Online
-linkTitle: '5'
+title: "June 5 — Is There A Difference?"
+linkTitle: "5"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. What! Has God power over the tongues of dogs? Can he keep curs from barking? Yes, it is even so."
 weight: 5
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. What! Has
-  God power over the tongues of dogs? Can he keep curs from barking? Yes, it is even
-  so.
 ---
 
 

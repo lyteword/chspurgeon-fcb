@@ -1,10 +1,8 @@
 ---
-title: August 22 - Wrath To God's Glory | Faith's Checkbook Online
-linkTitle: '22'
+title: "August 22 — Wrath To God's Glory"
+linkTitle: "22"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Wicked men will be wrathful."
 weight: 22
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Wicked men
-  will be wrathful.
 ---
 
 

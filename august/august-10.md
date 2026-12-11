@@ -1,10 +1,8 @@
 ---
-title: August 10 - He Lowers To Raise | Faith's Checkbook Online
-linkTitle: '10'
+title: "August 10 — He Lowers To Raise"
+linkTitle: "10"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. All my changes come from Him who never changes."
 weight: 10
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. All my changes
-  come from Him who never changes.
 ---
 
 

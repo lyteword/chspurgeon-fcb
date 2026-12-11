@@ -1,10 +1,8 @@
 ---
-title: October 21 - God's Multiplication Table | Faith's Checkbook Online
-linkTitle: '21'
+title: "October 21 — God's Multiplication Table"
+linkTitle: "21"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Works for the Lord often begin on a small scale, and they are none the worse for this."
 weight: 21
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Works for
-  the Lord often begin on a small scale, and they are none the worse for this.
 ---
 
 

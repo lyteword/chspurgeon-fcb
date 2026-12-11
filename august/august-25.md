@@ -1,10 +1,8 @@
 ---
-title: August 25 - Food And Rest | Faith's Checkbook Online
-linkTitle: '25'
+title: "August 25 — Food And Rest"
+linkTitle: "25"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Under the divine shepherdry saints are fed to the full."
 weight: 25
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Under the
-  divine shepherdry saints are fed to the full.
 ---
 
 

@@ -1,11 +1,8 @@
 ---
-title: December 24 - Over Jordan With Singing | Faith's Checkbook Online
-linkTitle: '24'
+title: "December 24 — Over Jordan With Singing"
+linkTitle: "24"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. That arch-enemy, the devil, is a liar from the beginning; but he is so very plausible that, like mother Eve, we are led to believe him."
 weight: 24
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. That arch-enemy,
-  the devil, is a liar from the beginning; but he is so very plausible that, like
-  mother Eve, we are led to believe him.
 ---
 
 

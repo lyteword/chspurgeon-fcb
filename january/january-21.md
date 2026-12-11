@@ -1,10 +1,8 @@
 ---
-title: January 21 - God's Enemies Shall Bow | Faith's Checkbook Online
-linkTitle: '21'
+title: "January 21 — God's Enemies Shall Bow"
+linkTitle: "21"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. The ungodly world is hard to teach."
 weight: 21
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. The ungodly
-  world is hard to teach.
 ---
 
 

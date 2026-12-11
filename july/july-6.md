@@ -1,10 +1,8 @@
 ---
-title: July 6 - His Love; His Gift; His Son | Faith's Checkbook Online
-linkTitle: '6'
+title: "July 6 — His Love; His Gift; His Son"
+linkTitle: "6"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Of all the stars in the sky the polestar is the most useful to the mariner."
 weight: 6
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Of all the
-  stars in the sky the polestar is the most useful to the mariner.
 ---
 
 

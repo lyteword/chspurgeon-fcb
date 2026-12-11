@@ -1,10 +1,8 @@
 ---
-title: February 26 - Truth Established | Faith's Checkbook Online
-linkTitle: '26'
+title: "February 26 — Truth Established"
+linkTitle: "26"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Truth wears well."
 weight: 26
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Truth wears
-  well.
 ---
 
 

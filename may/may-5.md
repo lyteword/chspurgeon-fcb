@@ -1,10 +1,8 @@
 ---
-title: May 5 - Why Remain Captive? | Faith's Checkbook Online
-linkTitle: '5'
+title: "May 5 — Why Remain Captive?"
+linkTitle: "5"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. God's own people may sell themselves into captivity by sin."
 weight: 5
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. God's own
-  people may sell themselves into captivity by sin.
 ---
 
 

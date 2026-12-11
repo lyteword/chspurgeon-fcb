@@ -1,10 +1,8 @@
 ---
-title: July 26 - A Change Of Name | Faith's Checkbook Online
-linkTitle: '26'
+title: "July 26 — A Change Of Name"
+linkTitle: "26"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. That day has come."
 weight: 26
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. That day has
-  come.
 ---
 
 

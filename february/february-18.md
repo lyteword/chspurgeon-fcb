@@ -1,10 +1,8 @@
 ---
-title: February 18 - God Will Answer | Faith's Checkbook Online
-linkTitle: '18'
+title: "February 18 — God Will Answer"
+linkTitle: "18"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. His own Spirit has wrought this desire in us, and therefore He will answer it."
 weight: 18
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. His own Spirit
-  has wrought this desire in us, and therefore He will answer it.
 ---
 
 

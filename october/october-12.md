@@ -1,10 +1,8 @@
 ---
-title: October 12 - Mark Of Covenant Grace | Faith's Checkbook Online
-linkTitle: '12'
+title: "October 12 — Mark Of Covenant Grace"
+linkTitle: "12"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Here we read of the true circumcision."
 weight: 12
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Here we read
-  of the true circumcision.
 ---
 
 

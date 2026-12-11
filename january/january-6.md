@@ -1,11 +1,8 @@
 ---
-title: January 6 - Help From Without | Faith's Checkbook Online
-linkTitle: '6'
+title: "January 6 — Help From Without"
+linkTitle: "6"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Yesterday's promise secured us strength for what we have to do, but this guarantees us aid in cases where we cannot act alone."
 weight: 6
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Yesterday's
-  promise secured us strength for what we have to do, but this guarantees us aid in
-  cases where we cannot act alone.
 ---
 
 

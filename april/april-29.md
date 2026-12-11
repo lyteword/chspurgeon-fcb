@@ -1,10 +1,8 @@
 ---
-title: April 29 - Forget And Forgive | Faith's Checkbook Online
-linkTitle: '29'
+title: "April 29 — Forget And Forgive"
+linkTitle: "29"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Be not in haste."
 weight: 29
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Be not in
-  haste.
 ---
 
 

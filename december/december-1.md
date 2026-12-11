@@ -1,10 +1,8 @@
 ---
-title: December 1 - True Walking Posture | Faith's Checkbook Online
-linkTitle: '1'
+title: "December 1 — True Walking Posture"
+linkTitle: "1"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. His walk may be slow, but it is sure."
 weight: 1
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. His walk may
-  be slow, but it is sure.
 ---
 
 

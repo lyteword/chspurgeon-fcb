@@ -1,11 +1,8 @@
 ---
-title: October 23 - Harvest Of Light, Gladness | Faith's Checkbook Online
-linkTitle: '23'
+title: "October 23 — Harvest Of Light, Gladness"
+linkTitle: "23"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Righteousness is often costly to the man who keeps to it at all hazards, but in the end it will bear its own expenses, and return an infinite profit."
 weight: 23
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Righteousness
-  is often costly to the man who keeps to it at all hazards, but in the end it will
-  bear its own expenses, and return an infinite profit.
 ---
 
 

@@ -1,10 +1,8 @@
 ---
-title: February 19 - Better Farther On | Faith's Checkbook Online
-linkTitle: '19'
+title: "February 19 — Better Farther On"
+linkTitle: "19"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. There is a limit to affliction."
 weight: 19
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. There is a
-  limit to affliction.
 ---
 
 

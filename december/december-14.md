@@ -1,10 +1,8 @@
 ---
-title: December 14 - Nothing Old | Faith's Checkbook Online
-linkTitle: '14'
+title: "December 14 — Nothing Old"
+linkTitle: "14"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Glory be to His name! All things need making new, for they are sadly battered and worn by sin."
 weight: 14
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Glory be to
-  His name! All things need making new, for they are sadly battered and worn by sin.
 ---
 
 

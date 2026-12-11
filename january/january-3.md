@@ -1,10 +1,8 @@
 ---
-title: January 3 - Rest On A Promise | Faith's Checkbook Online
-linkTitle: '3'
+title: "January 3 — Rest On A Promise"
+linkTitle: "3"
+description: "'Daily readings from Faith''s Checkbook by Charles Spurgeon. No promise is of private interpretation: it belongs not to one saint, but to all believers.'"
 weight: 3
-description: >
-  'Daily readings from Faith''s Checkbook by Charles Spurgeon. No promise
-  is of private interpretation: it belongs not to one saint, but to all believers.'
 ---
 
 

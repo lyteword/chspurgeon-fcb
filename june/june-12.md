@@ -1,10 +1,8 @@
 ---
-title: June 12 - Dwelling Safely Apart | Faith's Checkbook Online
-linkTitle: '12'
+title: "June 12 — Dwelling Safely Apart"
+linkTitle: "12"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. The more we dwell alone, the more safe shall we be."
 weight: 12
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. The more we
-  dwell alone, the more safe shall we be.
 ---
 
 

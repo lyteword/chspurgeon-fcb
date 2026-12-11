@@ -1,10 +1,8 @@
 ---
-title: October 1 - A Covenant He Remembers | Faith's Checkbook Online
-linkTitle: '1'
+title: "October 1 — A Covenant He Remembers"
+linkTitle: "1"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Those who fear God need not fear want."
 weight: 1
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Those who
-  fear God need not fear want.
 ---
 
 

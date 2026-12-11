@@ -1,10 +1,8 @@
 ---
-title: January 8 - Purity Of Heart And Life | Faith's Checkbook Online
-linkTitle: '8'
+title: "January 8 — Purity Of Heart And Life"
+linkTitle: "8"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Purity, even purity of heart, is the main thing to be aimed at."
 weight: 8
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Purity, even
-  purity of heart, is the main thing to be aimed at.
 ---
 
 

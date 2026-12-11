@@ -1,10 +1,8 @@
 ---
-title: February 13 - Blessed In The Field | Faith's Checkbook Online
-linkTitle: '13'
+title: "February 13 — Blessed In The Field"
+linkTitle: "13"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. So was Isaac blessed when he walked therein at eventide to meditate."
 weight: 13
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. So was Isaac
-  blessed when he walked therein at eventide to meditate.
 ---
 
 

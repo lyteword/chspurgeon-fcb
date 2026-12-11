@@ -1,10 +1,8 @@
 ---
-title: July 16 - Word To Him Who Halts | Faith's Checkbook Online
-linkTitle: '16'
+title: "July 16 — Word To Him Who Halts"
+linkTitle: "16"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. There are plenty of these lame ones, both male and female."
 weight: 16
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. There are
-  plenty of these lame ones, both male and female.
 ---
 
 

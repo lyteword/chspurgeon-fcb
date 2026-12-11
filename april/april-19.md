@@ -1,11 +1,8 @@
 ---
-title: April 19 - An Expert Searcher | Faith's Checkbook Online
-linkTitle: '19'
+title: "April 19 — An Expert Searcher"
+linkTitle: "19"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. This He does at the first when His elect are like wandering sheep that know not the Shepherd or the fold."
 weight: 19
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. This He does
-  at the first when His elect are like wandering sheep that know not the Shepherd
-  or the fold.
 ---
 
 

@@ -1,11 +1,8 @@
 ---
-title: March 6 - Guardian Of The Fatherless | Faith's Checkbook Online
-linkTitle: '6'
+title: "March 6 — Guardian Of The Fatherless"
+linkTitle: "6"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. This is an excellent reason for casting away all other confidences and relying upon the Lord alone."
 weight: 6
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. This is an
-  excellent reason for casting away all other confidences and relying upon the Lord
-  alone.
 ---
 
 

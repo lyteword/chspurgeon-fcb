@@ -1,10 +1,8 @@
 ---
-title: May 28 - Remind God Of His Promise | Faith's Checkbook Online
-linkTitle: '28'
+title: "May 28 — Remind God Of His Promise"
+linkTitle: "28"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. This is the sure way of prevailing with the Lord in prayer."
 weight: 28
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. This is the
-  sure way of prevailing with the Lord in prayer.
 ---
 
 

@@ -1,10 +1,8 @@
 ---
-title: December 5 - High Places Of Defense | Faith's Checkbook Online
-linkTitle: '5'
+title: "December 5 — High Places Of Defense"
+linkTitle: "5"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. The man to whom God has given grace to be of blameless life dwells in perfect security."
 weight: 5
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. The man to
-  whom God has given grace to be of blameless life dwells in perfect security.
 ---
 
 

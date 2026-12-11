@@ -1,10 +1,8 @@
 ---
-title: May 22 - Song Of Confidence | Faith's Checkbook Online
-linkTitle: '22'
+title: "May 22 — Song Of Confidence"
+linkTitle: "22"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Wretched walking in the midst of trouble."
 weight: 22
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Wretched walking
-  in the midst of trouble.
 ---
 
 

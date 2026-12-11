@@ -1,10 +1,8 @@
 ---
-title: January 14 - Rest Is A Gift | Faith's Checkbook Online
-linkTitle: '14'
+title: "January 14 — Rest Is A Gift"
+linkTitle: "14"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. We who are saved find rest in Jesus."
 weight: 14
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. We who are
-  saved find rest in Jesus.
 ---
 
 

@@ -1,10 +1,8 @@
 ---
-title: January 18 - Christ And His Children | Faith's Checkbook Online
-linkTitle: '18'
+title: "January 18 — Christ And His Children"
+linkTitle: "18"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Our Lord Jesus has not died in vain."
 weight: 18
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Our Lord Jesus
-  has not died in vain.
 ---
 
 

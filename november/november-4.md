@@ -1,10 +1,8 @@
 ---
-title: November 4 - You Mark The Trenches | Faith's Checkbook Online
-linkTitle: '4'
+title: "November 4 — You Mark The Trenches"
+linkTitle: "4"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Three armies were perishing of thirst, and the Lord interposed."
 weight: 4
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Three armies
-  were perishing of thirst, and the Lord interposed.
 ---
 
 

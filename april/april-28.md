@@ -1,10 +1,8 @@
 ---
-title: April 28 - It Becomes Mutual | Faith's Checkbook Online
-linkTitle: '28'
+title: "April 28 — It Becomes Mutual"
+linkTitle: "28"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Here is a mutual interest."
 weight: 28
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Here is a
-  mutual interest.
 ---
 
 

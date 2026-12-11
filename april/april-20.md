@@ -1,10 +1,8 @@
 ---
-title: April 20 - By Faith Not Feeling | Faith's Checkbook Online
-linkTitle: '20'
+title: "April 20 — By Faith Not Feeling"
+linkTitle: "20"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. I shall not die."
 weight: 20
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. I shall not
-  die.
 ---
 
 

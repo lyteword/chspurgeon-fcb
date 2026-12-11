@@ -1,10 +1,8 @@
 ---
-title: October 15 - Sustained By Feeding | Faith's Checkbook Online
-linkTitle: '15'
+title: "October 15 — Sustained By Feeding"
+linkTitle: "15"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. We live by virtue of our union with the Son of God."
 weight: 15
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. We live by
-  virtue of our union with the Son of God.
 ---
 
 

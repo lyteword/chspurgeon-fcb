@@ -1,10 +1,8 @@
 ---
-title: November 3 - In God's Time | Faith's Checkbook Online
-linkTitle: '3'
+title: "November 3 — In God's Time"
+linkTitle: "3"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Mercy may seem slow, but it is sure."
 weight: 3
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Mercy may
-  seem slow, but it is sure.
 ---
 
 

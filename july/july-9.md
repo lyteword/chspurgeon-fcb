@@ -1,10 +1,8 @@
 ---
-title: July 9 - Faithful And Useful | Faith's Checkbook Online
-linkTitle: '9'
+title: "July 9 — Faithful And Useful"
+linkTitle: "9"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. If David spoke thus, we may be sure that the Son of David will be of the same mind."
 weight: 9
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. If David spoke
-  thus, we may be sure that the Son of David will be of the same mind.
 ---
 
 

@@ -1,10 +1,8 @@
 ---
-title: Sept. 10 - Coming In; Going Out | Faith's Checkbook Online
-linkTitle: '10'
+title: "Sept. 10 — Coming In; Going Out"
+linkTitle: "10"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. The blessings of the law are not cancelled."
 weight: 10
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. The blessings
-  of the law are not cancelled.
 ---
 
 

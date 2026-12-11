@@ -1,10 +1,8 @@
 ---
-title: December 21 - From Anger To Love | Faith's Checkbook Online
-linkTitle: '21'
+title: "December 21 — From Anger To Love"
+linkTitle: "21"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. God never turns from His love, but He soon turns from His wrath."
 weight: 21
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. God never
-  turns from His love, but He soon turns from His wrath.
 ---
 
 

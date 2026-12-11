@@ -1,10 +1,8 @@
 ---
-title: June 23 - The Enemy Firsthand | Faith's Checkbook Online
-linkTitle: '23'
+title: "June 23 — The Enemy Firsthand"
+linkTitle: "23"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Neither did Sennacherib molest the city."
 weight: 23
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Neither did
-  Sennacherib molest the city.
 ---
 
 

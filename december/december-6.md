@@ -1,10 +1,8 @@
 ---
-title: December 6 - "through" Not Engulfed | Faith's Checkbook Online
-linkTitle: '6'
+title: "December 6 — \"through\" Not Engulfed"
+linkTitle: "6"
+description: "'Daily readings from Faith''s Checkbook by Charles Spurgeon. Bridge there is none: we must go through the waters, and feel the rush of the rivers.'"
 weight: 6
-description: >
-  'Daily readings from Faith''s Checkbook by Charles Spurgeon. Bridge there
-  is none: we must go through the waters, and feel the rush of the rivers.'
 ---
 
 

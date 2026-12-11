@@ -1,3 +1,11 @@
+---
+title: "Preface to Faith's Checkbook"
+linkTitle: "Preface"
+description: "Charles H. Spurgeon's introduction explaining how God's promises may be received and pleaded like checks drawn upon heaven's bank."
+weight: 1
+toc: true
+---
+
 # Preface
 
 A promise from God may very instructively be compared to a check

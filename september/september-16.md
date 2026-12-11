@@ -1,10 +1,8 @@
 ---
-title: Sept. 16 - Reward Is Certain | Faith's Checkbook Online
-linkTitle: '16'
+title: "Sept. 16 — Reward Is Certain"
+linkTitle: "16"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Well, I can do as much as that."
 weight: 16
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Well, I can
-  do as much as that.
 ---
 
 
