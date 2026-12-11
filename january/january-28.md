@@ -1,10 +1,8 @@
 ---
-title: January 28 - Tears Shall Cease | Faith's Checkbook Online
-linkTitle: '28'
+title: "January 28 — Tears Shall Cease"
+linkTitle: "28"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Yes, we shall come to this if we are believers."
 weight: 28
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Yes, we shall
-  come to this if we are believers.
 ---
 
 

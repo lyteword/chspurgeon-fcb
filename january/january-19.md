@@ -1,10 +1,8 @@
 ---
-title: January 19 - Mouth Confession; Heart Belief | Faith's Checkbook Online
-linkTitle: '19'
+title: "January 19 — Mouth Confession; Heart Belief"
+linkTitle: "19"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. There must be confession with the mouth."
 weight: 19
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. There must
-  be confession with the mouth.
 ---
 
 

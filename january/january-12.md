@@ -1,10 +1,8 @@
 ---
-title: January 12 - "love Unto The End" | Faith's Checkbook Online
-linkTitle: '12'
+title: "January 12 — \"love Unto The End\""
+linkTitle: "12"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. He may cast away for a season, but not for ever."
 weight: 12
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. He may cast
-  away for a season, but not for ever.
 ---
 
 

@@ -1,10 +1,8 @@
 ---
-title: January 4 - In Calm Repose | Faith's Checkbook Online
-linkTitle: '4'
+title: "January 4 — In Calm Repose"
+linkTitle: "4"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Yes, the Saints are to have peace."
 weight: 4
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Yes, the Saints
-  are to have peace.
 ---
 
 
