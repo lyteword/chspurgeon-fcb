@@ -1,10 +1,8 @@
 ---
-title: August 3 - The Right To Holy Things | Faith's Checkbook Online
-linkTitle: '3'
+title: "August 3 — The Right To Holy Things"
+linkTitle: "3"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Strangers, sojourners, and servants upon hire were not to eat of holy things."
 weight: 3
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Strangers,
-  sojourners, and servants upon hire were not to eat of holy things.
 ---
 
 

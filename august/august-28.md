@@ -1,10 +1,8 @@
 ---
-title: August 28 - Out Of Any Circumstance | Faith's Checkbook Online
-linkTitle: '28'
+title: "August 28 — Out Of Any Circumstance"
+linkTitle: "28"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Yes, I must and will pray."
 weight: 28
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Yes, I must
-  and will pray.
 ---
 
 

@@ -1,10 +1,8 @@
 ---
-title: August 16 - Uncover And Confess Sin | Faith's Checkbook Online
-linkTitle: '16'
+title: "August 16 — Uncover And Confess Sin"
+linkTitle: "16"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Here is the way of mercy for a guilty and repenting sinner."
 weight: 16
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Here is the
-  way of mercy for a guilty and repenting sinner.
 ---
 
 

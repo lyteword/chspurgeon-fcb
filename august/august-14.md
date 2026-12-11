@@ -1,11 +1,8 @@
 ---
-title: August 14 - Child Chastisement Not Forever | Faith's Checkbook Online
-linkTitle: '14'
+title: "August 14 — Child Chastisement Not Forever"
+linkTitle: "14"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. In the family of grace there is discipline, and that discipline is severe enough to make it an evil and a bitter thing to sin."
 weight: 14
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. In the family
-  of grace there is discipline, and that discipline is severe enough to make it an
-  evil and a bitter thing to sin.
 ---
 
 

@@ -1,10 +1,8 @@
 ---
-title: August 26 - He Of Tender Conscience | Faith's Checkbook Online
-linkTitle: '26'
+title: "August 26 — He Of Tender Conscience"
+linkTitle: "26"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Some are fat and flourishing, and therefore they are unkind to the feeble."
 weight: 26
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Some are fat
-  and flourishing, and therefore they are unkind to the feeble.
 ---
 
 

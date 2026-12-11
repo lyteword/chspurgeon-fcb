@@ -1,10 +1,8 @@
 ---
-title: August 9 - Pruning For Fruit-bearing | Faith's Checkbook Online
-linkTitle: '9'
+title: "August 9 — Pruning For Fruit-bearing"
+linkTitle: "9"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. This is a precious promise to one who lives for fruitfulness."
 weight: 9
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. This is a
-  precious promise to one who lives for fruitfulness.
 ---
 
 
