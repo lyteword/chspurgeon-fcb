@@ -1,10 +1,8 @@
 ---
-title: May 4 - Victory In Reverses | Faith's Checkbook Online
-linkTitle: '4'
+title: "May 4 — Victory In Reverses"
+linkTitle: "4"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. This may express the feeling of a man or woman down-trodden and oppressed."
 weight: 4
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. This may express
-  the feeling of a man or woman down-trodden and oppressed.
 ---
 
 

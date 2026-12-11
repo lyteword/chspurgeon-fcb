@@ -1,10 +1,8 @@
 ---
-title: May 14 - Surgery For Healing | Faith's Checkbook Online
-linkTitle: '14'
+title: "May 14 — Surgery For Healing"
+linkTitle: "14"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. It is the Lord's way to tear before He heals."
 weight: 14
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. It is the
-  Lord's way to tear before He heals.
 ---
 
 

@@ -1,10 +1,8 @@
 ---
-title: May 25 - God's Treasury | Faith's Checkbook Online
-linkTitle: '25'
+title: "May 25 — God's Treasury"
+linkTitle: "25"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. This refers first to the rain."
 weight: 25
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. This refers
-  first to the rain.
 ---
 
 
