@@ -1,10 +1,8 @@
 ---
-title: Sept. 1 - Abiding In Obedience, In Love | Faith's Checkbook Online
-linkTitle: '1'
+title: "Sept. 1 — Abiding In Obedience, In Love"
+linkTitle: "1"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. These things cannot be parted -- abiding in obedience, and abiding in the love of Jesus."
 weight: 1
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. These things
-  cannot be parted -- abiding in obedience, and abiding in the love of Jesus.
 ---
 
 
