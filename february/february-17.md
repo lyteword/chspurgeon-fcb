@@ -1,10 +1,8 @@
 ---
-title: February 17 - God Can Make You Strong | Faith's Checkbook Online
-linkTitle: '17'
+title: "February 17 — God Can Make You Strong"
+linkTitle: "17"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. God had done great things for King Asa and Judah, but yet they were a feeble folk."
 weight: 17
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. God had done
-  great things for King Asa and Judah, but yet they were a feeble folk.
 ---
 
 

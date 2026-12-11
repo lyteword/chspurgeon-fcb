@@ -1,9 +1,8 @@
 ---
-title: February 28 - Real Estate In Heaven | Faith's Checkbook Online
-linkTitle: '28'
+title: "February 28 — Real Estate In Heaven"
+linkTitle: "28"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. This is well."
 weight: 28
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. This is well.
 ---
 
 

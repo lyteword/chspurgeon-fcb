@@ -1,10 +1,8 @@
 ---
-title: February 27 - Unstaggering Trustfulness | Faith's Checkbook Online
-linkTitle: '27'
+title: "February 27 — Unstaggering Trustfulness"
+linkTitle: "27"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Suspense is dreadful."
 weight: 27
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Suspense is
-  dreadful.
 ---
 
 

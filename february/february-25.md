@@ -1,11 +1,8 @@
 ---
-title: February 25 - Set Apart | Faith's Checkbook Online
-linkTitle: '25'
+title: "February 25 — Set Apart"
+linkTitle: "25"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. This literal promise to Israel belongs spiritually to the seed after the Spirit, namely, to all believers."
 weight: 25
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. This literal
-  promise to Israel belongs spiritually to the seed after the Spirit, namely, to all
-  believers.
 ---
 
 

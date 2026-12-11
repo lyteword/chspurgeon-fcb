@@ -1,10 +1,8 @@
 ---
-title: February 29 - What Follows Us | Faith's Checkbook Online
-linkTitle: '29'
+title: "February 29 — What Follows Us"
+linkTitle: "29"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. A devout poet sings-"
 weight: 29
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. A devout poet
-  sings-
 ---
 
 

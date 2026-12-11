@@ -1,10 +1,8 @@
 ---
-title: February 8 - Joyful Security | Faith's Checkbook Online
-linkTitle: '8'
+title: "February 8 — Joyful Security"
+linkTitle: "8"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Fear of falling is wholesome."
 weight: 8
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Fear of falling
-  is wholesome.
 ---
 
 
