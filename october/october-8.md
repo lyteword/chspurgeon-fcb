@@ -1,10 +1,8 @@
 ---
-title: October 8 - Never Alone | Faith's Checkbook Online
-linkTitle: '8'
+title: "October 8 — Never Alone"
+linkTitle: "8"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. \"Forsaken\" is a dreary word."
 weight: 8
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. "Forsaken"
-  is a dreary word.
 ---
 
 

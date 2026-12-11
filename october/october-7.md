@@ -1,10 +1,8 @@
 ---
-title: October 7 - Always First In Fellowship | Faith's Checkbook Online
-linkTitle: '7'
+title: "October 7 — Always First In Fellowship"
+linkTitle: "7"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Where He appointed to meet His disciples, there He would be in due time."
 weight: 7
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Where He appointed
-  to meet His disciples, there He would be in due time.
 ---
 
 

@@ -1,10 +1,8 @@
 ---
-title: October 22 - Plead His Own Promise | Faith's Checkbook Online
-linkTitle: '22'
+title: "October 22 — Plead His Own Promise"
+linkTitle: "22"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. This is a promise pleaded, and so it yields double instruction to us."
 weight: 22
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. This is a
-  promise pleaded, and so it yields double instruction to us.
 ---
 
 

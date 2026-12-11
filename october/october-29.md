@@ -1,10 +1,8 @@
 ---
-title: October 29 - Maintain The Difference | Faith's Checkbook Online
-linkTitle: '29'
+title: "October 29 — Maintain The Difference"
+linkTitle: "29"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Pharoah has a people, and the Lord has a people."
 weight: 29
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Pharoah has
-  a people, and the Lord has a people.
 ---
 
 

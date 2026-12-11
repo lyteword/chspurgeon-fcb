@@ -1,10 +1,8 @@
 ---
-title: October 27 - His Service, Face, Name | Faith's Checkbook Online
-linkTitle: '27'
+title: "October 27 — His Service, Face, Name"
+linkTitle: "27"
+description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Three choice blessings will be ours in the glory land."
 weight: 27
-description: >
-  Daily readings from Faith's Checkbook by Charles Spurgeon. Three choice
-  blessings will be ours in the glory land.
 ---
 
 
