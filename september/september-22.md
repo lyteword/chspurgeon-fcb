@@ -1,12 +1,12 @@
 ---
-title: "Sept. 22 — Broad Rivers Without Galleys"
+title: "September 22 — Broad Rivers Without Galleys"
 linkTitle: "22"
 description: "Daily readings from Faith's Checkbook by Charles Spurgeon. The Lord will be to us the greatest good without any of the drawbacks which seem necessarily to attend the best earthly things."
 weight: 22
 ---
 
 
-# Sept. 22 - Broad Rivers Without Galleys
+# September 22 - Broad Rivers Without Galleys
 
 *"But there the glorious Lord will be unto us a place of broad rivers and streams; wherein shall go no galley with oars, neither shall gallant ship pass thereby"* &mdash; Isa. 33:21
 
