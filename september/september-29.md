@@ -1,12 +1,12 @@
 ---
-title: "Sept. 29 — To Glorify Christ Jesus"
+title: "September 29 — To Glorify Christ Jesus"
 linkTitle: "29"
 description: "Daily readings from Faith's Checkbook by Charles Spurgeon. The Holy Ghost Himself cannot better glorify the Lord Jesus than by showing to us Christ's own things."
 weight: 29
 ---
 
 
-# Sept. 29 - To Glorify Christ Jesus
+# September 29 - To Glorify Christ Jesus
 
 *"He shall glorify me: for he shall receive of mine, and shall shew it unto you."* &mdash; John 16:14
 
