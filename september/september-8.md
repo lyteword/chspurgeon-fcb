@@ -1,12 +1,12 @@
 ---
-title: "Sept. 8 — Broken And Smoking"
+title: "September 8 — Broken And Smoking"
 linkTitle: "8"
 description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Then I may reckon upon tender treatment from my Lord."
 weight: 8
 ---
 
 
-# Sept. 8 - Broken And Smoking
+# September 8 - Broken And Smoking
 
 *"A bruised reed shall he not break, and the smoking flax shall he not quench"* &mdash; Isa. 42:3
 
