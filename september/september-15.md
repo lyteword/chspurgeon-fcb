@@ -1,12 +1,12 @@
 ---
-title: "Sept. 15 — The Safest Shelter"
+title: "September 15 — The Safest Shelter"
 linkTitle: "15"
 description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Who this MAN is we all know."
 weight: 15
 ---
 
 
-# Sept. 15 - The Safest Shelter
+# September 15 - The Safest Shelter
 
 *"And a man shall be as an hiding-place from the wind and a covert from the tempest."* &mdash; Isa. 32:2
 
