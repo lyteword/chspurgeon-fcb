@@ -1,12 +1,12 @@
 ---
-title: "Sept. 18 — Complete Safety"
+title: "September 18 — Complete Safety"
 linkTitle: "18"
 description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Yes, there is no safety like that which comes of dwelling near to God."
 weight: 18
 ---
 
 
-# Sept. 18 - Complete Safety
+# September 18 - Complete Safety
 
 *"And of Benjamin he said, The beloved of the Lord shall dwell in safety by him; and the Lord shall cover him all the day long, and he shall dwell between his shoulders"* &mdash; Deut. 33:12
 
