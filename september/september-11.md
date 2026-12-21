@@ -1,12 +1,12 @@
 ---
-title: "Sept. 11 — Sufferers Make Strong Believers"
+title: "September 11 — Sufferers Make Strong Believers"
 linkTitle: "11"
 description: "Daily readings from Faith's Checkbook by Charles Spurgeon. This is as good as a promise."
 weight: 11
 ---
 
 
-# Sept. 11 - Sufferers Make Strong Believers
+# September 11 - Sufferers Make Strong Believers
 
 *"It is good for a man that he bear the yoke in his youth"* &mdash; Lam. 3:27
 
