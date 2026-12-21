@@ -1,12 +1,12 @@
 ---
-title: "Sept. 20 — Perfect Willingness"
+title: "September 20 — Perfect Willingness"
 linkTitle: "20"
 description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Blessed be the God of grace that it is so! He has a people whom He has chosen from of old to be His peculiar portion."
 weight: 20
 ---
 
 
-# Sept. 20 - Perfect Willingness
+# September 20 - Perfect Willingness
 
 *"Thy people shall be willing in the day of thy power"* &mdash; Ps. 110:3
 
