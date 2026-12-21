@@ -1,12 +1,12 @@
 ---
-title: "Sept. 21 — Let Trials Bless"
+title: "September 21 — Let Trials Bless"
 linkTitle: "21"
 description: "Daily readings from Faith's Checkbook by Charles Spurgeon. This is a promise in essence if not in form."
 weight: 21
 ---
 
 
-# Sept. 21 - Let Trials Bless
+# September 21 - Let Trials Bless
 
 *"Knowing that tribulation worketh patience"* &mdash; Rom. 5:3
 
