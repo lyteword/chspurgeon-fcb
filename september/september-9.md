@@ -1,12 +1,12 @@
 ---
-title: "Sept. 9 — Fear Has Its Place"
+title: "September 9 — Fear Has Its Place"
 linkTitle: "9"
 description: "Daily readings from Faith's Checkbook by Charles Spurgeon. The fear of the Lord is the beginning and the foundation of all true religion."
 weight: 9
 ---
 
 
-# Sept. 9 - Fear Has Its Place
+# September 9 - Fear Has Its Place
 
 *"Happy is the man that feareth alway"* &mdash; Prov. 28:14
 
