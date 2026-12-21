@@ -1,12 +1,12 @@
 ---
-title: "Sept. 1 — Abiding In Obedience, In Love"
+title: "September 1 — Abiding In Obedience, In Love"
 linkTitle: "1"
 description: "Daily readings from Faith's Checkbook by Charles Spurgeon. These things cannot be parted -- abiding in obedience, and abiding in the love of Jesus."
 weight: 1
 ---
 
 
-# Sept. 1 - Abiding In Obedience, In Love
+# September 1 - Abiding In Obedience, In Love
 
 *"If ye keep my commandments, ye shall abide in my love"* &mdash; John 15:10
 
