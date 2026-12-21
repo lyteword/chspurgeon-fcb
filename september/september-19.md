@@ -1,12 +1,12 @@
 ---
-title: "Sept. 19 — The Reason For Singing"
+title: "September 19 — The Reason For Singing"
 linkTitle: "19"
 description: "Daily readings from Faith's Checkbook by Charles Spurgeon. What a word is this! Jehovah God in the center of His people in all the majesty of His power! This presence alone suffices to inspire us with peace and hope."
 weight: 19
 ---
 
 
-# Sept. 19 - The Reason For Singing
+# September 19 - The Reason For Singing
 
 *"The Lord thy God in the midst of thee is mighty; he will save, he will rejoice over thee with joy; he will rest in his love, he will joy over thee with singing"* &mdash; Zeph. 3:17
 
