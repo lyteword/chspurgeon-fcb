@@ -1,12 +1,12 @@
 ---
-title: "Sept. 27 — The Divine Light In Darkness"
+title: "September 27 — The Divine Light In Darkness"
 linkTitle: "27"
 description: "Daily readings from Faith's Checkbook by Charles Spurgeon. It may be that my soul sits in darkness; and if this be of a spiritual kind, no human power can bring me light."
 weight: 27
 ---
 
 
-# Sept. 27 - The Divine Light In Darkness
+# September 27 - The Divine Light In Darkness
 
 *"For thou wilt light my candle"* &mdash; Ps. 18:28
 
