@@ -1,12 +1,12 @@
 ---
-title: "Sept. 14 — Mark Of Divine Approval"
+title: "September 14 — Mark Of Divine Approval"
 linkTitle: "14"
 description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Yes, he is blessed while he is enduring the trial."
 weight: 14
 ---
 
 
-# Sept. 14 - Mark Of Divine Approval
+# September 14 - Mark Of Divine Approval
 
 *"Blessed is the man that endureth temptation: for when he is tried, he shall receive the crown of life, which the Lord hath promised to them that love him"* &mdash; James 1:12
 
