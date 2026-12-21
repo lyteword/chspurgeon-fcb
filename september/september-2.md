@@ -1,12 +1,12 @@
 ---
-title: "Sept. 2 — Follow To Know"
+title: "September 2 — Follow To Know"
 linkTitle: "2"
 description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Not all at once, but by degrees shall we attain to holy knowledge, and our business is to persevere and learn by little and little."
 weight: 2
 ---
 
 
-# Sept. 2 - Follow To Know
+# September 2 - Follow To Know
 
 *"Then shall we know, if we follow on to know the Lord"* &mdash; Hosea 6:3
 
