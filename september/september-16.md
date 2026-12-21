@@ -1,12 +1,12 @@
 ---
-title: "Sept. 16 — Reward Is Certain"
+title: "September 16 — Reward Is Certain"
 linkTitle: "16"
 description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Well, I can do as much as that."
 weight: 16
 ---
 
 
-# Sept. 16 - Reward Is Certain
+# September 16 - Reward Is Certain
 
 *"And whosoever shall give to drink unto one of these little ones a cup of cold water only in the name of a disciple, verily I say unto you, he shall in no wise lose his reward"* &mdash; Matt. 10:42
 
