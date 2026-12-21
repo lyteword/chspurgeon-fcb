@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this digital edition, please cite both the repository and the underlying historical work using these metadata."
+type: dataset
+title: "Faith's Checkbook (Digital Edition)"
+authors:
+  - name: "LyteWord"
+date-released: "2026-12-21"
+repository-code: "https://github.com/lyteword/chspurgeon-fcb"
+url: "https://github.com/lyteword/chspurgeon-fcb"
+license: CC0-1.0
+keywords:
+  - devotional
+  - daily-readings
+  - charles-spurgeon
+  - faiths-checkbook
+  - bible-promises
+  - markdown
+  - public-domain
+references:
+  - type: book
+    title: "The Cheque Book of the Bank of Faith: Being Precious Promises Arranged for Daily Use, with Brief Experimental Comments"
+    authors:
+      - family-names: "Spurgeon"
+        given-names: "Charles Haddon"
+    year: 1888
+    publisher:
+      name: "Passmore & Alabaster"
+      city: "London"
+    notes: "First published in London by Passmore & Alabaster in 1888; early authorized American editions were issued by A. C. Armstrong & Son (New York, 1888-1889) and later the American Tract Society (New York, 1893), widely known in the United States as Faith's Checkbook."
+  - type: data
+    title: "Faith's Checkbook"
+    authors:
+      - family-names: "Spurgeon"
+        given-names: "Charles Haddon"
+    publisher:
+      name: "Christian Classics Ethereal Library"
+      city: "Grand Rapids"
+    url: "https://www.ccel.org/ccel/spurgeon/checkbook.html"
