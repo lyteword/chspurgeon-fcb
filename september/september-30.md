@@ -1,12 +1,12 @@
 ---
-title: "Sept. 30 — Needs To Open Our Mouths"
+title: "September 30 — Needs To Open Our Mouths"
 linkTitle: "30"
 description: "Daily readings from Faith's Checkbook by Charles Spurgeon. What an encouragement to pray! Our human notions would lead us to ask small things because our deservings are so small; but the Lord would have us request great blessings."
 weight: 30
 ---
 
 
-# Sept. 30 - Needs To Open Our Mouths
+# September 30 - Needs To Open Our Mouths
 
 *"Open thy mouth wide, and I will fill it"* &mdash; Ps. 81:10
 
