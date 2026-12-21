@@ -1,12 +1,12 @@
 ---
-title: "Sept. 24 — The Life-giving Stream"
+title: "September 24 — The Life-giving Stream"
 linkTitle: "24"
 description: "Daily readings from Faith's Checkbook by Charles Spurgeon. The living waters, in the prophet's vision, flowed into the Dead Sea, and carried life with them, even into that stagnant lake."
 weight: 24
 ---
 
 
-# Sept. 24 - The Life-giving Stream
+# September 24 - The Life-giving Stream
 
 *"And it shall come to pass, that every thing that liveth, which moveth, whithersoever the rivers shall come, shall live"* &mdash; Ezek. 47:9
 
