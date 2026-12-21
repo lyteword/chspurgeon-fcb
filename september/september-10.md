@@ -1,12 +1,12 @@
 ---
-title: "Sept. 10 — Coming In; Going Out"
+title: "September 10 — Coming In; Going Out"
 linkTitle: "10"
 description: "Daily readings from Faith's Checkbook by Charles Spurgeon. The blessings of the law are not cancelled."
 weight: 10
 ---
 
 
-# Sept. 10 - Coming In; Going Out
+# September 10 - Coming In; Going Out
 
 *"Blessed shalt thou be when thou comest in, and blessed shalt thou be when thou goest out"* &mdash; Deut. 28:6
 
