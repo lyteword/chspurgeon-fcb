@@ -1,12 +1,12 @@
 ---
-title: "Sept. 12 — What Of My House?"
+title: "September 12 — What Of My House?"
 linkTitle: "12"
 description: "Daily readings from Faith's Checkbook by Charles Spurgeon. This gospel for a man with a sword at his throat is the gospel for me."
 weight: 12
 ---
 
 
-# Sept. 12 - What Of My House?
+# September 12 - What Of My House?
 
 *"Believe on the Lord Jesus Christ, and thou shalt be saved, and thy house"* &mdash; Acts 16:31
 
