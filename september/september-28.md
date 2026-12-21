@@ -1,12 +1,12 @@
 ---
-title: "Sept. 28 — Work Is Done; Rest In Him"
+title: "September 28 — Work Is Done; Rest In Him"
 linkTitle: "28"
 description: "Daily readings from Faith's Checkbook by Charles Spurgeon. God has provided a Sabbath, and some must enter into it."
 weight: 28
 ---
 
 
-# Sept. 28 - Work Is Done; Rest In Him
+# September 28 - Work Is Done; Rest In Him
 
 *"There remaineth therefore a rest to the people of God"* &mdash; Heb. 4:9
 
