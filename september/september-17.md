@@ -1,12 +1,12 @@
 ---
-title: "Sept. 17 — Like Palm And Cedar"
+title: "September 17 — Like Palm And Cedar"
 linkTitle: "17"
 description: "'Daily readings from Faith''s Checkbook by Charles Spurgeon. These trees are not trained and pruned by man: palms and cedars are \"trees of the Lord,\" and it is by His care that they flourish; even so it is with the saints of the Lord, they are His own care.'"
 weight: 17
 ---
 
 
-# Sept. 17 - Like Palm And Cedar
+# September 17 - Like Palm And Cedar
 
 *"The righteous shall flourish like the palm tree: he shall grow like a cedar in Lebanon"* &mdash; Ps. 92:12
 
