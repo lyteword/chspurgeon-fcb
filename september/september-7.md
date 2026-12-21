@@ -1,12 +1,12 @@
 ---
-title: "Sept. 7 — The Reach Of Almighty Grace"
+title: "September 7 — The Reach Of Almighty Grace"
 linkTitle: "7"
 description: "Daily readings from Faith's Checkbook by Charles Spurgeon. Sovereign grace can make strangers into sons, and the Lord here declares His purpose to deal thus with rebels, and make them know what He has done."
 weight: 7
 ---
 
 
-# Sept. 7 - The Reach Of Almighty Grace
+# September 7 - The Reach Of Almighty Grace
 
 *"It shall come to pass, that in the place where it was said unto them, Ye are not my people, there it shall be said unto them, Ye are the sons of the living God"* &mdash; Hosea 1:10
 
